@@ -5,7 +5,7 @@
 
 This project presents an interactive **Tata Motors Financial & Sales Performance Dashboard** developed using **Power BI** to analyze key financial and sales metrics across global markets. The dashboard provides business leaders with a centralized view of revenue, profitability, cash flow, sales performance, and regional trends through interactive visualizations and dynamic filters. It enables users to evaluate business performance, identify high-performing markets, and support strategic decision-making with real-time insights.
 
- [Click Here View Interactive Power BI Dashboard](https://github.com/Sanketnaik-467/Tata-Sales-Analysis-Dashboard/blob/f4ab6b63c64473b815dd6c0130112817f0b75f4f/TATA_Motors_Financial%20and%20Sales_Analysis_Dashboard.pbix)
+ [Click Here View Interactive Power BI Dashboard](https://github.com/Sanketnaik-467/Adidas-Profile-Analysis-Dashboard/blob/6ee31e5de370368683fa390075db2108e1854de3/Adidas_Sales_Performance_Dashboard.pbix)
 <br><br>
 
 ## Business Challenge
@@ -36,7 +36,7 @@ Using **Power BI**, the financial and sales dataset was transformed into an exec
 
 ## Netflix-Content-Analytics-Dashboard Overview
 
-<img src="https://github.com/Sanketnaik-467/Tata-Sales-Analysis-Dashboard/blob/f4ab6b63c64473b815dd6c0130112817f0b75f4f/TATA_Motors_Financial%20and%20Sales_Analysis_Dashboard.png" alt="Image Description" width="600">
+<img src="https://github.com/Sanketnaik-467/Adidas-Profile-Analysis-Dashboard/blob/6ee31e5de370368683fa390075db2108e1854de3/Adidas_Profit_Analysis_Dashboard.png" width="600">
 
 ## Outcome
 
