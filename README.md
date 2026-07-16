@@ -1,44 +1,46 @@
 # Adidas-Profile-Analysis-Dashboard
-# 📊  # Tata-Sales & Financial-Analysis-Dashboard | Power BI
+# 📊  # Adidas-Profile-Analysis-Dashboard | Power BI
 
 ## Overview
 
-This project presents an interactive **Tata Motors Financial & Sales Performance Dashboard** developed using **Power BI** to analyze key financial and sales metrics across global markets. The dashboard provides business leaders with a centralized view of revenue, profitability, cash flow, sales performance, and regional trends through interactive visualizations and dynamic filters. It enables users to evaluate business performance, identify high-performing markets, and support strategic decision-making with real-time insights.
+This project presents an interactive **Adidas Profit Analysis Dashboard** developed using **Microsoft Power BI**. The dashboard provides a comprehensive analysis of Adidas sales and profit performance across North America from 2020 to 2021. It enables business users to monitor key financial metrics, evaluate regional and product-wise profitability, identify seasonal sales trends, and support data-driven decision-making through interactive visualizations.
 
  [Click Here View Interactive Power BI Dashboard](https://github.com/Sanketnaik-467/Adidas-Profile-Analysis-Dashboard/blob/6ee31e5de370368683fa390075db2108e1854de3/Adidas_Sales_Performance_Dashboard.pbix)
 <br><br>
 
 ## Business Challenge
 
-Managing financial and sales performance across multiple countries requires continuous monitoring of revenue, profitability, and operational efficiency. Traditional reporting methods often make it difficult to identify market trends, compare regional performance, and evaluate financial health effectively. This dashboard addresses these challenges by consolidating financial and sales data into an interactive reporting solution that delivers meaningful insights for informed business decisions.
+Organizations often struggle to gain a unified view of sales and profitability across different regions, retailers, and product categories. Manual reporting makes it difficult to identify high-performing products, profitable retail partners, seasonal demand patterns, and regional business opportunities. This dashboard addresses these challenges by transforming raw sales data into meaningful business insights through an interactive reporting solution.
 
 ## Solution
 
-Using **Power BI**, the financial and sales dataset was transformed into an executive-level business intelligence dashboard. Interactive slicers enable users to filter data by **Year**, **Country**, and **Currency**, while KPI cards provide a quick overview of essential business metrics. The dashboard combines revenue trends, country-wise sales performance, financial indicators, cash flow analysis, and strategic insights into a single reporting interface, allowing users to monitor business performance efficiently and make data-driven decisions.
+Using **Power BI**, the Adidas sales dataset was transformed into a dynamic executive dashboard featuring **interactive slicers, KPI cards, trend analysis, geographical visualization, and comparative charts**. Users can filter data by Sales Method and Invoice Date to analyze business performance from multiple perspectives. The dashboard combines financial KPIs with visual analytics, enabling faster business insights and better strategic decision-making.
 
 ## Key Features
 
-• Interactive KPI cards displaying Units Sold, Total Revenue, Net Profit, EBITDA, Average Profit, and Cash Flow.
+• Interactive KPI cards displaying Total Sales, Total Profit, Total Units Sold, Average Price per Unit, and Profit Margin.
 
-•Revenue Trend analysis to monitor financial performance across different years.
+• Month-wise profit trend analysis to identify seasonal business performance.
 
-•Revenue by Country map for geographical sales and revenue analysis.
+• Geographic profit visualization across North American states.
 
-•Top Countries by Revenue visualization for market performance comparison.
+• Region-wise profit distribution using an interactive pie chart.
 
-•Cash Flow Trend analysis to evaluate financial stability over time.
+• Retailer performance comparison to identify top profit-generating retail partners.
 
-•Revenue Distribution of Top 5 Countries for regional contribution analysis.
+• Product-wise profit analysis across different Adidas product categories.
 
-•Dynamic slicers for Year, Country, and Currency filtering.
+• Dynamic slicers for Sales Method and Invoice Date filtering.
+
+• Professional dark-themed dashboard designed for executive reporting.
+
 
 ## Dashboard Preview
 
-## Netflix-Content-Analytics-Dashboard Overview
+## Adidas-Profile-Analysis-Dashboard Overview
 
 <img src="https://github.com/Sanketnaik-467/Adidas-Profile-Analysis-Dashboard/blob/6ee31e5de370368683fa390075db2108e1854de3/Adidas_Profit_Analysis_Dashboard.png" width="600">
 
 ## Outcome
 
-This dashboard transforms Tata Motors' financial and sales data into an interactive business intelligence solution that enables effective financial monitoring, sales analysis, and strategic decision-making. By integrating KPI reporting, trend analysis, geographical insights, cash flow monitoring, and regional revenue analysis into a single dashboard, the project demonstrates practical expertise in **Power BI, DAX, data visualization, business intelligence, and financial analytics.** It serves as a professional portfolio project showcasing the ability to convert complex business data into meaningful and actionable insights for organizational growth.
-
+This dashboard converts Adidas sales data into actionable business intelligence by providing clear visibility into profitability, regional performance, retailer contribution, and product profitability. It enables management to identify peak-performing months, optimize retail partnerships, evaluate product performance, and make informed strategic decisions based on real-time insights. The project demonstrates practical expertise in **Power BI, Data Visualization, KPI Design, DAX, Data Modeling, and Business Intelligence reporting**, making it a strong addition to a professional data analytics portfolio.
